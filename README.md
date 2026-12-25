@@ -1,10 +1,10 @@
 <a href="https://lavadigital.es"><img src="assets/hero.png" width="100%" alt="Lava Digital: consultoría de implementación de software e inteligencia artificial."></a>
 
-# Alejandro Muller
+# Alejandro Müller Medina
 
 ### Desarrollo software e IA que encajan en tu negocio, no al revés.
 
-Soy el fundador de **[Lava Digital](https://lavadigital.es)**, una consultora de Lanzarote que implementa software a medida e inteligencia artificial en empresas. Llevo más de 4 años trabajando como desarrollador full-stack y estudio Ingeniería Informática en la Universidad de Sevilla.
+Product engineer y desarrollador full-stack. Dirijo **[Lava Digital](https://lavadigital.es)**, la consultora de software e IA que fundé en Lanzarote, y **[Sirvo](https://www.sirvo.es/)**, un SaaS de reservas para hostelería que varios restaurantes de Canarias usan a diario. Estudio Ingeniería Informática de Computadores en la Universidad de Sevilla.
 
 <a href="https://lavadigital.es"><img src="assets/btn-web.svg" height="44" alt="Web: lavadigital.es"></a>
 <a href="https://www.linkedin.com/in/alejandromume/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
@@ -19,7 +19,8 @@ Soy el fundador de **[Lava Digital](https://lavadigital.es)**, una consultora de
 | **Software a medida** | Aplicaciones empresariales, plataformas SaaS y sistemas de gestión |
 | **Inteligencia artificial** | Modelos de lenguaje y RAG conectados a los datos de cada empresa, y automatización |
 | **Ciberseguridad e infraestructura** | Servidores Linux securizados y auditoría de vulnerabilidades |
-| **SEO técnico** | Core Web Vitals y arquitectura web: +450 % de tráfico orgánico en 3 meses tras reescribir varios sitios con Next.js |
+| **Producto y conversión** | A/B testing y mejoras de UX: +35 % de tasa de conversión media |
+| **SEO técnico** | Core Web Vitals y arquitectura web: +500 % de tráfico orgánico en 6 meses tras reescribir sitios de clientes con Next.js |
 
 <br>
 
@@ -32,6 +33,18 @@ Soy el fundador de **[Lava Digital](https://lavadigital.es)**, una consultora de
 <a href="https://lavadigital.es/casos/sirvo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caso-sirvo-dark.svg"><img src="assets/caso-sirvo-light.svg" width="100%" alt="Sirvo"></picture></a>
 
 **Producto propio.** Sistema de reservas para restaurantes sin comisión por comensal: agente de IA en WhatsApp, plano de mesas, check-in con QR y fianzas anti no-show. [sirvo.es](https://www.sirvo.es/)
+
+**En prensa.** [Entrevista en La Voz de Lanzarote](https://www.lavozdelanzarote.com/ekonomus/emprendedores/alejandro-muller-lanzaroteno-desafia-gigantes-reservas-con-ia-creada-isla_243739_102.html) sobre el lanzamiento de Sirvo, mayo de 2026.
+
+<details>
+<summary><b>Cómo está hecho</b></summary>
+<br>
+
+- **Arquitectura:** SaaS multi-tenant con React, Next.js, Node.js y Supabase, con los datos de cada restaurante aislados mediante RLS
+- **IA:** asistente de reservas por WhatsApp con RAG de OpenAI y Claude Sonnet y Haiku
+- **Servicios:** pagos con Polar.sh, notificaciones con Resend y monitorización de errores con Sentry
+
+</details>
 
 <a href="https://lavadigital.es/casos/el-cangrejo-rojo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caso-cangrejo-rojo-dark.svg"><img src="assets/caso-cangrejo-rojo-light.svg" width="100%" alt="El Cangrejo Rojo"></picture></a>
 
@@ -52,9 +65,12 @@ Soy el fundador de **[Lava Digital](https://lavadigital.es)**, una consultora de
 | Capa | Herramientas |
 |:--|:--|
 | **Lenguajes** | TypeScript · JavaScript · Python · PHP · C# |
-| **Web** | React · Next.js · Astro · Node.js · Express |
-| **Datos** | PostgreSQL · MySQL |
-| **Infraestructura** | Linux · Docker · Git · Vercel |
+| **Frontend** | React · Next.js · Astro · Tailwind CSS |
+| **Móvil** | React Native · Expo |
+| **Backend** | Node.js · Express · Flask · API REST |
+| **IA** | OpenAI · Claude · RAG |
+| **Datos** | PostgreSQL · MySQL · Supabase · Prisma |
+| **Infraestructura** | Linux · Docker · Coolify · PM2 · Vercel · CI/CD |
 | **CMS** | WordPress · PrestaShop |
 
 <br>
@@ -73,4 +89,4 @@ Soy el fundador de **[Lava Digital](https://lavadigital.es)**, una consultora de
 
 **¿Tienes un proceso que debería funcionar solo?** Escríbeme a [hola@lavadigital.es](mailto:hola@lavadigital.es).
 
-<sub>Hecho en Lanzarote</sub>
+<sub>Español nativo · Inglés B2 · Alemán A2 · Chino YCT 2<br>Hecho en Lanzarote</sub>
