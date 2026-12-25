@@ -1,38 +1,76 @@
-# alejandromume
+<a href="https://lavadigital.es"><img src="assets/hero.png" width="100%" alt="Lava Digital: consultoría de implementación de software e inteligencia artificial."></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandromume/)
-[![ProtonMail](https://img.shields.io/badge/ProtonMail-8B89CC?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:alejandromume80@protonmail.com)
-[![Website](https://img.shields.io/badge/Web-lavadigital.es-4CAF50?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://lavadigital.es)
+# Alejandro Muller
+
+### Desarrollo software e IA que encajan en tu negocio, no al revés.
+
+Soy el fundador de **[Lava Digital](https://lavadigital.es)**, una consultora de Lanzarote que implementa software a medida e inteligencia artificial en empresas. Llevo más de 4 años trabajando como desarrollador full-stack y estudio Ingeniería Informática en la Universidad de Sevilla.
+
+<a href="https://lavadigital.es"><img src="assets/btn-web.svg" height="44" alt="Web: lavadigital.es"></a>
+<a href="https://www.linkedin.com/in/alejandromume/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:alejandromume80@protonmail.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
+
+<br>
+
+## Qué hago
+
+| Área | En qué consiste |
+|:--|:--|
+| **Software a medida** | Aplicaciones empresariales, plataformas SaaS y sistemas de gestión |
+| **Inteligencia artificial** | Modelos de lenguaje y RAG conectados a los datos de cada empresa, y automatización |
+| **Ciberseguridad e infraestructura** | Servidores Linux securizados y auditoría de vulnerabilidades |
+| **SEO técnico** | Core Web Vitals y arquitectura web: +450 % de tráfico orgánico en 3 meses tras reescribir varios sitios con Next.js |
+
+<br>
+
+## Trabajo seleccionado
+
+<a href="https://lavadigital.es/casos/sirvo"><img src="assets/sirvo-50.svg" width="100%" alt="50 % menos de llamadas en los restaurantes que usan Sirvo, con reservas por web y WhatsApp con IA."></a>
+
+<br><br>
+
+<a href="https://lavadigital.es/casos/sirvo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caso-sirvo-dark.svg"><img src="assets/caso-sirvo-light.svg" width="100%" alt="Sirvo"></picture></a>
+
+**Producto propio.** Sistema de reservas para restaurantes sin comisión por comensal: agente de IA en WhatsApp, plano de mesas, check-in con QR y fianzas anti no-show. [sirvo.es](https://www.sirvo.es/)
+
+<a href="https://lavadigital.es/casos/el-cangrejo-rojo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caso-cangrejo-rojo-dark.svg"><img src="assets/caso-cangrejo-rojo-light.svg" width="100%" alt="El Cangrejo Rojo"></picture></a>
+
+**Hostelería.** De plugins genéricos de WordPress a un sistema de reservas propio. Aquí nació Sirvo.
+
+<a href="https://lavadigital.es/casos/la-bohemia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caso-la-bohemia-dark.svg"><img src="assets/caso-la-bohemia-light.svg" width="100%" alt="La Bohemia"></picture></a>
+
+**Hostelería.** De la libreta de reservas a una web nueva con Sirvo integrado.
+
+<a href="https://lavadigital.es/casos/marquez-y-de-leon-abogados"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caso-marquez-y-de-leon-dark.svg"><img src="assets/caso-marquez-y-de-leon-light.svg" width="100%" alt="Márquez y de León"></picture></a>
+
+**Despacho de abogados.** Diseño y desarrollo de una presencia online seria y clara.
+
+<br>
+
+## Stack
+
+| Capa | Herramientas |
+|:--|:--|
+| **Lenguajes** | TypeScript · JavaScript · Python · PHP · C# |
+| **Web** | React · Next.js · Astro · Node.js · Express |
+| **Datos** | PostgreSQL · MySQL |
+| **Infraestructura** | Linux · Docker · Git · Vercel |
+| **CMS** | WordPress · PrestaShop |
+
+<br>
+
+## Open source
+
+| Proyecto | Qué es | Estrellas |
+|:--|:--|:--|
+| **[ubunly-zsh-theme](https://github.com/alejandromume/ubunly-zsh-theme)** | La consola de Kali Linux, en Ubuntu | ![Estrellas](https://img.shields.io/github/stars/alejandromume/ubunly-zsh-theme?style=flat-square&label=%E2%98%85&labelColor=151413&color=B74530) |
+| **[macos-zsh-theme](https://github.com/alejandromume/macos-zsh-theme)** | Tema de zsh al estilo de la terminal de macOS | ![Estrellas](https://img.shields.io/github/stars/alejandromume/macos-zsh-theme?style=flat-square&label=%E2%98%85&labelColor=151413&color=B74530) |
+| **[sharex-for-linux](https://github.com/alejandromume/sharex-for-linux)** | Capturas con subida automática en cualquier distro de Linux | ![Estrellas](https://img.shields.io/github/stars/alejandromume/sharex-for-linux?style=flat-square&label=%E2%98%85&labelColor=151413&color=B74530) |
+
+<br>
 
 ---
 
-## Sobre mí
+**¿Tienes un proceso que debería funcionar solo?** Escríbeme a [hola@lavadigital.es](mailto:hola@lavadigital.es).
 
-Soy estudiante de Ingeniería Informática en la Universidad de Sevilla con más de 4 años de experiencia como desarrollador Full-Stack freelance. Actualmente, lidero la agencia digital **Lava Digital**, especializada en desarrollo web a medida, SEO técnico, campañas SEM y asesoramiento digital para pymes y el sector turístico.
-
-Cuento con experiencia desarrollando aplicaciones web y nativas usando tecnologías modernas como React, Next.js (App Router, SSR/SSG), Astro, Express.js, Python y PHP, así como sistemas CMS como WordPress y PrestaShop. Además, tengo habilidades avanzadas en administración de servidores Linux y un interés creciente en ciberseguridad e IA.
-
-## Tecnologías
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-1f6487?style=for-the-badge&logo=mysql&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-## Experiencia profesional
-
-### Fundador y CEO - Lava Digital (Octubre 2024 - Actualidad)  
-- Dirijo una agencia digital especializada en desarrollo web a medida, SEO técnico y campañas SEM para el sector turístico y pymes locales.  
-- Lideré reescritura técnica de varios sitios con Next.js, optimizando Core Web Vitals y URLs SEO-friendly, logrando incrementar un 450% el tráfico orgánico en 3 meses.  
+<sub>Hecho en Lanzarote</sub>
